@@ -1,19 +1,19 @@
-const CACHE_VERSION = "athar-sehy-v4";
+const CACHE_VERSION = "athar-sehy-v5";
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const RUNTIME_CACHE = `${CACHE_VERSION}-runtime`;
 
 const PRECACHE_URLS = [
   "./",
   "./index.html",
-  "./style.css?v=4",
-  "./i18n-en.js?v=4",
-  "./app.js?v=4",
+  "./style.css?v=5",
+  "./i18n-en.js?v=5",
+  "./app.js?v=5",
   "./athardata.json",
   "./manifest.webmanifest",
+  "./assets/icons/logo-heartbeat.svg",
   "./assets/icons/apple-touch-icon.png",
   "./assets/icons/pwa-192x192.png",
   "./assets/icons/pwa-512x512.png",
-  "./src/assets/images/athar_health_logo_1798723652781.jpg",
   "./src/assets/images/hero_public_health_1798663961170.jpg"
 ];
 

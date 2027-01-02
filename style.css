@@ -1778,10 +1778,14 @@ html[lang="en"] .quiz-progress-fill {
 }
 
 .poster-brand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
   font-family: var(--font-display);
   font-size: 1rem;
   font-weight: 700;
-  opacity: 0.9;
+  opacity: 0.92;
 }
 
 .poster-main {
