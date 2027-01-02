@@ -204,7 +204,7 @@
       title: "التقدم في التشخيص المبكر للأمراض غير المعدية",
       excerpt: "التقنيات الحديثة تتيح اكتشاف الأمراض المزمنة مثل السكري وأمراض القلب في مراحلها الأولية، مما يعزز فرص العلاج الفعال والوقاية من المضاعفات.",
       fullContent: "كشفت الدراسات الحديثة عن طفرات نوعية في تقنيات التشخيص المبكر للأمراض غير المعدية، مثل استخدام التحليل الرقمي للصور الطبية وتطوير فحوصات دم أكثر دقة للكشف عن المؤشرات الحيوية المبكرة للسكري، أمراض القلب، وبعض أنواع السرطان. هذه الابتكارات تفتح آفاقاً جديدة للتدخل الوقائي والعلاجي، مما يساهم في تحسين نوعية حياة المرضى وتقليل العبء على أنظمة الرعاية الصحية. كما تساعد المتابعة الدورية في اكتشاف عوامل الخطر قبل ظهور الأعراض السريرية.",
-      image: "/src/assets/images/news_diagnostics_1798663961684.jpg",
+      image: "./src/assets/images/news_diagnostics_1798663961684.jpg",
       alt: "باحثة تعدّل مجهراً ضوئياً في مختبر حديث",
       category: "تشخيص مبكر",
       source: "مراكز البحوث الطبية"
@@ -214,7 +214,7 @@
       title: "حملات توعية ناجحة لمكافحة سوء التغذية في المناطق الريفية",
       excerpt: "جهود مكثفة لزيادة الوعي بأهمية الغذاء المتوازن وتحسين الممارسات الغذائية تسفر عن نتائج إيجابية في المجتمعات المحلية.",
       fullContent: "أطلقت المنظمات الصحية المحلية في العديد من المناطق الريفية حملات توعية مكثفة تركز على أهمية الغذاء المتوازن، التنوع الغذائي، وكيفية الاستفادة القصوى من الموارد المحلية المتاحة كالبقوليات وزيت الزيتون والخضروات الموسمية. تضمنت هذه الحملات جلسات إرشاد حول التغذية السليمة للأطفال والنساء الحوامل وتوزيع مواد تثقيفية مبسطة، وأظهرت النتائج الأولية تحسناً ملحوظاً في الوعي بالممارسات الغذائية الصحية.",
-      image: "/src/assets/images/news_nutrition_1798663962091.jpg",
+      image: "./src/assets/images/news_nutrition_1798663962091.jpg",
       alt: "أطعمة متوسطية صحية تشمل زيت الزيتون والبقوليات والخضروات الطازجة",
       category: "تغذية وتوعية",
       source: "المنظمات الصحية المحلية"
@@ -224,7 +224,7 @@
       title: "الاستعداد للمستقبل: أهمية التأهب للأوبئة القادمة",
       excerpt: "الدروس المستفادة من الجوائح السابقة تسلط الضوء على ضرورة بناء أنظمة صحية مرنة وقادرة على الاستجابة السريعة لأي تهديدات وبائية.",
       fullContent: "في ضوء الخبرات المكتسبة من الجوائح العالمية، بات من الضروري تعزيز استراتيجيات التأهب للأوبئة المستقبلية. يشمل ذلك تطوير أنظمة رصد وبائي متقدمة، تعزيز القدرات المخبرية للكشف السريع عن مسببات الأمراض، وتأمين سلاسل إمداد مستدامة للمعدات الطبية واللقاحات. كما تتطلب هذه الاستراتيجيات بناء كوادر صحية مدربة ومؤهلة وتفعيل برامج توعية مجتمعية مستمرة.",
-      image: "/src/assets/images/news_prevention_1798663963079.jpg",
+      image: "./src/assets/images/news_prevention_1798663963079.jpg",
       alt: "قوارير زجاجية طبية نظيفة وسماعة طبيب فوق صينية حجرية",
       category: "تأهب وبائي",
       source: "خبراء الصحة العامة"
@@ -234,7 +234,7 @@
       title: "تأثير التلوث البيئي على صحة الجهاز التنفسي",
       excerpt: "دراسات حديثة تربط بين ارتفاع مستويات تلوث الهواء وزيادة أمراض الجهاز التنفسي مثل الربو والتهاب الشعب الهوائية المزمن.",
       fullContent: "يتزايد الاهتمام العالمي بتأثير التلوث البيئي، وخاصة جودة الهواء، على صحة الجهاز التنفسي. فقد أظهرت الأبحاث أن التعرض المستمر للملوثات الدقيقة والغبار العالق يمكن أن يؤدي إلى تفاقم أمراض الجهاز التنفسي المزمنة مثل الربو ومرض الانسداد الرئوي المزمن. تدعو المنظمات الصحية إلى تبني سياسات للحد من الانبعاثات وتعزيز التشجير الحضري وتحسين التهوية الداخلية لحماية صحة السكان.",
-      image: "/src/assets/images/news_environment_1798663962595.jpg",
+      image: "./src/assets/images/news_environment_1798663962595.jpg",
       alt: "ممشى ساحلي مشجر بأشجار الزيتون في هواء صباحي نقي",
       category: "صحة بيئية",
       source: "وكالة حماية البيئة"
@@ -244,7 +244,7 @@
       title: "الابتكارات في علاج أمراض القلب والأوعية الدموية",
       excerpt: "تشهد الأبحاث الطبية تطورات ملحوظة في أساليب علاج أمراض القلب، من الأدوية الجديدة إلى التقنيات الجراحية الأقل توغلاً.",
       fullContent: "تواصل الأوساط العلمية تحقيق إنجازات في مجال أمراض القلب والأوعية الدموية. فقد تم الكشف عن أدوية جديدة تستهدف آليات مرضية محددة وتوفر خيارات علاجية أكثر فعالية وأقل آثاراً جانبية. كما تشهد الجراحات القلبية تطوراً نحو الإجراءات الأقل توغلاً التي تقلل من فترة التعافي والمخاطر المرتبطة بالعمليات الكبرى.",
-      image: "/src/assets/images/news_cardiology_1798722679087.jpg",
+      image: "./src/assets/images/news_cardiology_1798722679087.jpg",
       alt: "سماعة طبيب وجهاز لوحي يعرض تخطيط نبض القلب في عيادة حديثة",
       category: "صحة القلب",
       source: "معهد القلب العالمي"
@@ -254,7 +254,7 @@
       title: "تأثير التكنولوجيا على الصحة النفسية للمراهقين",
       excerpt: "دراسات حديثة تبحث العلاقة بين الاستخدام المفرط للأجهزة الرقمية وتأثيراته على جودة النوم والصحة النفسية.",
       fullContent: "تُظهر الدراسات الحديثة أن الاستخدام المفرط للأجهزة الرقمية، وخاصة قبل النوم، يمكن أن يؤثر على جودة النوم ويزيد من مستويات القلق والتوتر لدى المراهقين. ومع ذلك، تظل التكنولوجيا أداة إيجابية للتعلم والتواصل عند استخدامها باعتدال. ينصح الخبراء بوضع حدود واضحة لاستخدام الشاشات وتشجيع الأنشطة البدنية والاجتماعية الواقعية.",
-      image: "/src/assets/images/news_mental_health_1798722681282.jpg",
+      image: "./src/assets/images/news_mental_health_1798722681282.jpg",
       alt: "مكتب هادئ قرب نافذة تطل على أشجار الزيتون مع هاتف مقلوب ودفتر لتمثيل التوازن الرقمي",
       category: "صحة نفسية",
       source: "المعهد الوطني للصحة النفسية"
@@ -264,7 +264,7 @@
       title: "أهمية التلقيح ضد الأمراض المعدية المنتشرة",
       excerpt: "التلقيح يظل من أنجع الطرق وأكثرها فعالية للوقاية من مجموعة واسعة من الأمراض المعدية وحماية صحة الفرد والمجتمع.",
       fullContent: "يمثل التلقيح حجر الزاوية في استراتيجيات الصحة العامة العالمية، وقد أثبت فعاليته في الحد من انتشار أمراض كانت تهدد الحياة سابقاً. يعمل كل لقاح على تدريب جهاز المناعة للتعرف على مسببات الأمراض ومكافحتها مبكراً، ما يقلل خطر الإصابة الشديدة والمضاعفات خصوصاً لدى الأطفال وكبار السن وأصحاب الأمراض المزمنة.",
-      image: "/src/assets/images/news_vaccination_1798722681505.jpg",
+      image: "./src/assets/images/news_vaccination_1798722681505.jpg",
       alt: "صينية تحضير لقاحات طبية مع قوارير زجاجية وقفازات معقمة في ضوء نهاري",
       category: "تحصين ولقاحات",
       source: "منظمة الصحة العالمية"
@@ -708,6 +708,11 @@
     breathingCycles: 0,
 
     activeSpeechBtn: null,
+    activeSpeechBtnHtml: "",
+    activeSpeechBtnLabel: "",
+    speechSessionId: 0,
+    speechTimer: null,
+    speechKeepAlive: null,
     savedIds: new Set(),
     savedItems: [],
     originalArabic: new Map(),
@@ -776,36 +781,237 @@
     });
   };
 
-  // -------------------- Text-to-Speech --------------------
+  // -------------------- Text-to-Speech (Mobile & Cross-Browser Safe) --------------------
+  const hasSpeechAPI = () =>
+    typeof window !== "undefined" &&
+    "speechSynthesis" in window &&
+    typeof window.SpeechSynthesisUtterance !== "undefined";
+
+  const pickBestVoice = (langPrefix) => {
+    if (!hasSpeechAPI()) return null;
+    let voices = [];
+    try {
+      voices = window.speechSynthesis.getVoices() || [];
+    } catch {
+      return null;
+    }
+    if (!voices.length) return null;
+    const prefix = langPrefix.toLowerCase();
+    const preferred =
+      prefix === "ar"
+        ? ["ar-sa", "ar-eg", "ar-ly", "ar-ae", "ar-jo", "ar-ma", "ar-tn", "ar-dz", "ar-kw", "ar"]
+        : ["en-us", "en-gb", "en-au", "en-ca", "en"];
+    for (const code of preferred) {
+      const exact = voices.find((v) => (v.lang || "").toLowerCase().replace("_", "-") === code);
+      if (exact) return exact;
+    }
+    const localMatch = voices.find(
+      (v) => v.localService && (v.lang || "").toLowerCase().startsWith(prefix)
+    );
+    if (localMatch) return localMatch;
+    return voices.find((v) => (v.lang || "").toLowerCase().startsWith(prefix)) || null;
+  };
+
+  const splitSpeechChunks = (rawText, maxLen = 180) => {
+    const clean = String(rawText || "")
+      .replace(/[\r\n]+/g, ". ")
+      .replace(/\s+/g, " ")
+      .trim();
+    if (!clean) return [];
+    const sentences = clean.split(/(?<=[.!?؟،؛:])\s+/);
+    const chunks = [];
+    let current = "";
+    for (const s of sentences) {
+      if (!s) continue;
+      if (s.length > maxLen) {
+        if (current) {
+          chunks.push(current);
+          current = "";
+        }
+        const words = s.split(/\s+/);
+        let part = "";
+        for (const w of words) {
+          if (part && part.length + w.length + 1 > maxLen) {
+            chunks.push(part);
+            part = w;
+          } else {
+            part = part ? `${part} ${w}` : w;
+          }
+        }
+        if (part) chunks.push(part);
+      } else if (current && current.length + s.length + 1 > maxLen) {
+        chunks.push(current);
+        current = s;
+      } else {
+        current = current ? `${current} ${s}` : s;
+      }
+    }
+    if (current) chunks.push(current);
+    return chunks;
+  };
+
+  const resetSpeechBtnUI = () => {
+    if (state.activeSpeechBtn) {
+      state.activeSpeechBtn.classList.remove("is-speaking");
+      if (state.activeSpeechBtnHtml) {
+        state.activeSpeechBtn.innerHTML = state.activeSpeechBtnHtml;
+      }
+      if (state.activeSpeechBtnLabel) {
+        state.activeSpeechBtn.setAttribute("aria-label", state.activeSpeechBtnLabel);
+        state.activeSpeechBtn.setAttribute("title", state.activeSpeechBtnLabel);
+      }
+    }
+    state.activeSpeechBtn = null;
+    state.activeSpeechBtnHtml = "";
+    state.activeSpeechBtnLabel = "";
+  };
+
+  const stopSpeak = () => {
+    state.speechSessionId += 1;
+    if (state.speechTimer) {
+      clearTimeout(state.speechTimer);
+      state.speechTimer = null;
+    }
+    if (state.speechKeepAlive) {
+      clearInterval(state.speechKeepAlive);
+      state.speechKeepAlive = null;
+    }
+    if (hasSpeechAPI()) {
+      try {
+        window.speechSynthesis.cancel();
+      } catch {
+        // ignore cancel errors on restricted browsers
+      }
+    }
+    resetSpeechBtnUI();
+  };
+
+  if (hasSpeechAPI()) {
+    try {
+      window.speechSynthesis.getVoices();
+      if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.addEventListener("voiceschanged", () => {
+          try {
+            window.speechSynthesis.getVoices();
+          } catch {}
+        });
+      }
+    } catch {}
+  }
+
   const toggleSpeak = (btn, text) => {
-    if (!("speechSynthesis" in window)) {
+    if (!hasSpeechAPI()) {
       showToast(tStr("toastNoSpeech", "متصفحك لا يدعم القراءة الصوتية"));
       return;
     }
-    if (state.activeSpeechBtn === btn && speechSynthesis.speaking) {
-      speechSynthesis.cancel();
-      btn.classList.remove("is-speaking");
-      state.activeSpeechBtn = null;
+
+    // Clicking the currently active speaking button toggles stop
+    if (state.activeSpeechBtn === btn) {
+      stopSpeak();
       return;
     }
-    speechSynthesis.cancel();
-    if (state.activeSpeechBtn) {
-      state.activeSpeechBtn.classList.remove("is-speaking");
-    }
-    const utter = new SpeechSynthesisUtterance(text);
-    utter.lang = isEn() ? "en-US" : "ar-SA";
-    utter.rate = 0.96;
-    utter.onend = () => {
-      btn.classList.remove("is-speaking");
-      if (state.activeSpeechBtn === btn) state.activeSpeechBtn = null;
-    };
-    utter.onerror = () => {
-      btn.classList.remove("is-speaking");
-      if (state.activeSpeechBtn === btn) state.activeSpeechBtn = null;
-    };
+
+    const chunks = splitSpeechChunks(text);
+    if (!chunks.length) return;
+
+    const wasBusy = window.speechSynthesis.speaking || window.speechSynthesis.pending;
+    stopSpeak();
+
+    const sessionId = state.speechSessionId;
+    const enMode = isEn();
+    const langPrefix = enMode ? "en" : "ar";
+    const fallbackLang = enMode ? "en-US" : "ar-SA";
+
+    // Capture button original UI before switching to stop indicator
     state.activeSpeechBtn = btn;
+    state.activeSpeechBtnHtml = btn.innerHTML;
+    state.activeSpeechBtnLabel = btn.getAttribute("aria-label") || "";
     btn.classList.add("is-speaking");
-    speechSynthesis.speak(utter);
+    const stopLabel = tStr("stopSpeak", enMode ? "Stop" : "إيقاف");
+    btn.setAttribute("aria-label", stopLabel);
+    btn.setAttribute("title", stopLabel);
+    if (btn.classList.contains("icon-btn")) {
+      btn.innerHTML = `<i class="fas fa-stop" aria-hidden="true"></i>`;
+    } else {
+      btn.innerHTML = `<i class="fas fa-stop" aria-hidden="true"></i><span>${escapeHtml(stopLabel)}</span>`;
+    }
+
+    const startChunks = () => {
+      if (state.speechSessionId !== sessionId) return;
+      const synth = window.speechSynthesis;
+      let voices = [];
+      try {
+        voices = synth.getVoices() || [];
+      } catch {}
+      const selectedVoice = pickBestVoice(langPrefix);
+
+      if (!enMode && voices.length > 0 && !selectedVoice) {
+        stopSpeak();
+        showToast(tStr("toastNoVoice", "لا يوجد صوت عربي مثبت على جهازك للقراءة الصوتية"));
+        return;
+      }
+
+      try {
+        if (synth.paused) synth.resume();
+      } catch {}
+
+      // Keep-alive prevents Chrome/Android from pausing long speech after ~15s
+      state.speechKeepAlive = setInterval(() => {
+        if (state.speechSessionId !== sessionId) {
+          clearInterval(state.speechKeepAlive);
+          state.speechKeepAlive = null;
+          return;
+        }
+        try {
+          if (synth.speaking && synth.paused) synth.resume();
+        } catch {}
+      }, 10000);
+
+      let idx = 0;
+      const speakNext = () => {
+        if (state.speechSessionId !== sessionId) return;
+        if (idx >= chunks.length) {
+          stopSpeak();
+          return;
+        }
+        const utter = new window.SpeechSynthesisUtterance(chunks[idx]);
+        utter.lang = selectedVoice ? selectedVoice.lang : fallbackLang;
+        if (selectedVoice) utter.voice = selectedVoice;
+        utter.rate = enMode ? 0.98 : 0.94;
+        utter.pitch = 1;
+        utter.volume = 1;
+
+        utter.onend = () => {
+          if (state.speechSessionId !== sessionId) return;
+          idx += 1;
+          speakNext();
+        };
+        utter.onerror = (ev) => {
+          if (state.speechSessionId !== sessionId) return;
+          const code = ev && ev.error ? ev.error : "";
+          stopSpeak();
+          if (code !== "canceled" && code !== "interrupted") {
+            showToast(tStr("toastSpeechErr", "تعذر تشغيل القراءة الصوتية على هذا الجهاز حالياً"));
+          }
+        };
+
+        try {
+          synth.speak(utter);
+        } catch {
+          stopSpeak();
+          showToast(tStr("toastSpeechErr", "تعذر تشغيل القراءة الصوتية على هذا الجهاز حالياً"));
+        }
+      };
+
+      speakNext();
+    };
+
+    // Short delay after cancel() prevents Android Chrome & iOS Safari from dropping the new utterance
+    if (wasBusy) {
+      state.speechTimer = setTimeout(startChunks, 70);
+    } else {
+      startChunks();
+    }
   };
 
   // -------------------- Clipboard & Sharing --------------------
@@ -1258,11 +1464,11 @@
   };
 
   // -------------------- Editorial News --------------------
-  const DEFAULT_NEWS_IMAGE = "/src/assets/images/hero_public_health_1798663961170.jpg";
+  const DEFAULT_NEWS_IMAGE = "./src/assets/images/hero_public_health_1798663961170.jpg";
 
   const renderNewsMedia = (item) => {
     const src = item && item.image ? item.image : DEFAULT_NEWS_IMAGE;
-    return `<img src="${escapeHtml(src)}" alt="${escapeHtml(item?.alt || item?.title || (isEn() ? "Health report" : "خبر صحي"))}" loading="lazy" referrerpolicy="no-referrer" onerror="if(this.dataset.fallbackApplied!=='1'){this.dataset.fallbackApplied='1';this.src='${DEFAULT_NEWS_IMAGE}';}">`;
+    return `<img src="${escapeHtml(src)}" alt="${escapeHtml(item?.alt || item?.title || (isEn() ? "Health report" : "خبر صحي"))}" loading="lazy" decoding="async" onerror="if(this.dataset.fallbackApplied!=='1'){this.dataset.fallbackApplied='1';this.src='${DEFAULT_NEWS_IMAGE}';}">`;
   };
 
   const renderNews = () => {
@@ -1338,7 +1544,7 @@
         <span class="sep">·</span>
         <span>${escapeHtml(item.source)}</span>
       </div>
-      ${item.image ? `<img class="article-hero-img" src="${escapeHtml(item.image)}" alt="${escapeHtml(item.alt || item.title)}" referrerpolicy="no-referrer">` : ""}
+      ${item.image ? `<img class="article-hero-img" src="${escapeHtml(item.image)}" alt="${escapeHtml(item.alt || item.title)}" decoding="async" onerror="if(this.dataset.fallbackApplied!=='1'){this.dataset.fallbackApplied='1';this.src='${DEFAULT_NEWS_IMAGE}';}">` : ""}
       <p class="article-body-text">${escapeHtml(item.fullContent)}</p>
       <div style="display:flex; gap:10px; flex-wrap:wrap; padding-top:12px; border-top:1px solid var(--border);">
         <button type="button" class="btn btn-primary btn-sm" id="modalArticleSpeakBtn">
@@ -2069,6 +2275,7 @@
 
     // Stop any ongoing speech or breathing timer wording mismatch
     if (!skipDynamicRefresh && prevLang !== target) {
+      stopSpeak();
       state.tipsCategory = "all";
       state.tipsPathway = "all";
       document.querySelectorAll("#audiencePathways .pathway-btn").forEach((b) => {
@@ -2164,17 +2371,22 @@
       document.getElementById("utilityBackdrop").classList.remove("open");
     });
     document.getElementById("closeArticleBtn")?.addEventListener("click", () => {
+      stopSpeak();
       document.getElementById("articleBackdrop").classList.remove("open");
     });
 
     // Backdrop click & Escape key close
     document.querySelectorAll(".backdrop").forEach((bd) => {
       bd.addEventListener("click", (e) => {
-        if (e.target === bd) bd.classList.remove("open");
+        if (e.target === bd) {
+          if (bd.id === "articleBackdrop") stopSpeak();
+          bd.classList.remove("open");
+        }
       });
     });
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") {
+        stopSpeak();
         document.querySelectorAll(".backdrop.open").forEach((bd) => bd.classList.remove("open"));
       }
     });
@@ -2711,7 +2923,7 @@
         resolve(img);
       };
       img.onerror = () => resolve(null);
-      img.src = "/src/assets/images/athar_health_logo_1798723652781.jpg";
+      img.src = "./src/assets/images/athar_health_logo_1798723652781.jpg";
     });
 
   const wrapCanvasText = (ctx, text, maxWidth) => {
@@ -2911,7 +3123,7 @@
   const initPWA = () => {
     if ("serviceWorker" in navigator) {
       window.addEventListener("load", () => {
-        navigator.serviceWorker.register("/sw.js").then((reg) => {
+        navigator.serviceWorker.register("./sw.js").then((reg) => {
           reg.update().catch(() => {});
         }).catch(() => {});
       });

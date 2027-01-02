@@ -1,20 +1,20 @@
-const CACHE_VERSION = "athar-sehy-v3";
+const CACHE_VERSION = "athar-sehy-v4";
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const RUNTIME_CACHE = `${CACHE_VERSION}-runtime`;
 
 const PRECACHE_URLS = [
-  "/",
-  "/index.html",
-  "/style.css?v=3",
-  "/i18n-en.js?v=3",
-  "/app.js?v=3",
-  "/athardata.json",
-  "/manifest.webmanifest",
-  "/assets/icons/apple-touch-icon.png",
-  "/assets/icons/pwa-192x192.png",
-  "/assets/icons/pwa-512x512.png",
-  "/src/assets/images/athar_health_logo_1798723652781.jpg",
-  "/src/assets/images/hero_public_health_1798663961170.jpg"
+  "./",
+  "./index.html",
+  "./style.css?v=4",
+  "./i18n-en.js?v=4",
+  "./app.js?v=4",
+  "./athardata.json",
+  "./manifest.webmanifest",
+  "./assets/icons/apple-touch-icon.png",
+  "./assets/icons/pwa-192x192.png",
+  "./assets/icons/pwa-512x512.png",
+  "./src/assets/images/athar_health_logo_1798723652781.jpg",
+  "./src/assets/images/hero_public_health_1798663961170.jpg"
 ];
 
 self.addEventListener("install", (event) => {
@@ -62,7 +62,7 @@ self.addEventListener("fetch", (event) => {
   // Same-origin HTML, JS, CSS & athardata.json: Network-first with cache fallback
   const isCodeOrData =
     request.mode === "navigate" ||
-    url.pathname === "/" ||
+    url.pathname.endsWith("/") ||
     url.pathname.endsWith(".html") ||
     url.pathname.endsWith(".js") ||
     url.pathname.endsWith(".css") ||
@@ -82,7 +82,7 @@ self.addEventListener("fetch", (event) => {
           const cached = await caches.match(request);
           if (cached) return cached;
           if (request.mode === "navigate") {
-            return (await caches.match("/index.html")) || (await caches.match("/"));
+            return (await caches.match("./index.html")) || (await caches.match("./"));
           }
           return Response.error();
         })

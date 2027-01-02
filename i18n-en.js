@@ -832,6 +832,8 @@ window.ATHAR_EN = {
     toastInstalled: "Impact Health installed on your device",
     toastOnline: "Internet connection restored",
     toastNoSpeech: "Speech playback is not supported in this browser",
+    toastNoVoice: "No Arabic voice is installed on this device for audio reading",
+    toastSpeechErr: "Unable to play audio on this device right now",
     toastLinkCopied: "Link copied for sharing",
     toastShareDone: "Shared successfully",
     pdfSub: "Impact Health Public Health Platform",

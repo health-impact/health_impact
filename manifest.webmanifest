@@ -1,10 +1,10 @@
 {
-  "id": "/",
+  "id": "./",
   "name": "أثر صحي | نصائح الصحة العامة المعتمدة",
   "short_name": "أثر صحي",
   "description": "منصة ليبية تقدم نصائح موثوقة في الصحة العامة، مكافحة العدوى، سلامة الغذاء، والإسعافات الأولية تحت إشراف متخصصين.",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "orientation": "portrait-primary",
   "dir": "rtl",
@@ -14,19 +14,19 @@
   "categories": ["health", "medical", "education"],
   "icons": [
     {
-      "src": "/assets/icons/pwa-192x192.png",
+      "src": "./assets/icons/pwa-192x192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/assets/icons/pwa-512x512.png",
+      "src": "./assets/icons/pwa-512x512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/assets/icons/pwa-maskable-512x512.png",
+      "src": "./assets/icons/pwa-maskable-512x512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
